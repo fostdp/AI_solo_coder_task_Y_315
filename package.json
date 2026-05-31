@@ -1,0 +1,44 @@
+{
+  "name": "ancient-tofu-simulation",
+  "version": "2.0.0",
+  "description": "古代豆腐制作模拟全栈应用 - 工程化版本",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "debug": "node --inspect server.js",
+    "init-db": "node scripts/init-db.js",
+    "backup-db": "node scripts/backup-db.js",
+    "seed-data": "node scripts/seed-data.js",
+    "test": "node tests/run-tests.js",
+    "test:models": "node tests/model.test.js",
+    "lint": "eslint \"src/**/*.js\" \"server.js\"",
+    "lint:fix": "eslint \"src/**/*.js\" \"server.js\" --fix",
+    "format": "prettier --write \"src/**/*.js\" \"server.js\" \"public/**/*.js\""
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sql.js": "^1.10.3"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0",
+    "prettier": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/ancient-tofu-simulation.git"
+  },
+  "keywords": [
+    "tofu",
+    "ancient-food",
+    "simulation",
+    "canvas",
+    "food-science",
+    "protein-coagulation"
+  ],
+  "author": "Ancient Food Technology Research",
+  "license": "MIT"
+}

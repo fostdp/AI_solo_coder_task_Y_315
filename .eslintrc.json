@@ -1,0 +1,57 @@
+{
+  "env": {
+    "browser": true,
+    "node": true,
+    "es2021": true
+  },
+  "extends": "eslint:recommended",
+  "parserOptions": {
+    "ecmaVersion": "latest",
+    "sourceType": "script"
+  },
+  "rules": {
+    "indent": ["error", 2, { "SwitchCase": 1 }],
+    "linebreak-style": ["error", "unix"],
+    "quotes": ["warn", "single", { "avoidEscape": true }],
+    "semi": ["error", "always"],
+    "no-console": ["warn", { "allow": ["warn", "error", "info", "debug"] }],
+    "no-unused-vars": ["warn", { "argsIgnorePattern": "^_" }],
+    "no-var": "warn",
+    "prefer-const": "warn",
+    "eqeqeq": ["error", "always"],
+    "curly": ["error", "all"],
+    "no-eval": "error",
+    "no-implied-eval": "error",
+    "no-new-func": "error",
+    "no-script-url": "error",
+    "no-useless-escape": "warn",
+    "no-empty": ["error", { "allowEmptyCatch": true }],
+    "no-extra-semi": "error",
+    "no-floating-decimal": "error",
+    "no-loss-of-precision": "error",
+    "no-constructor-return": "error",
+    "no-self-compare": "error",
+    "no-unmodified-loop-condition": "error",
+    "no-useless-return": "warn"
+  },
+  "globals": {
+    "AF": "readonly",
+    "TofuRecipe": "readonly",
+    "ProteinCoagulationModel": "readonly",
+    "WaterDrainageModel": "readonly",
+    "PressingModel": "readonly",
+    "SoymilkParticleSystem": "readonly",
+    "ParticleSystem": "readonly",
+    "CanvasRenderer": "readonly",
+    "Store": "readonly",
+    "createStore": "readonly",
+    "loggerMiddleware": "readonly",
+    "persistMiddleware": "readonly",
+    "loadPersistedState": "readonly",
+    "ApiService": "readonly",
+    "api": "readonly",
+    "ChartRenderer": "readonly",
+    "ControlPanel": "readonly",
+    "tofuApp": "readonly"
+  }
+}
